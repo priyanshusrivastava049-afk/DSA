@@ -134,6 +134,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0094-binary-tree-inorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0227-basic-calculator-ii](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0227-basic-calculator-ii/) | Medium |
@@ -210,6 +211,7 @@
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0144-binary-tree-preorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -219,6 +221,7 @@
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0144-binary-tree-preorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -227,4 +230,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 <!---LeetCode Topics End-->
