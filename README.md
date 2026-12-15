@@ -215,6 +215,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0700-search-in-a-binary-search-tree](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -228,6 +229,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0700-search-in-a-binary-search-tree](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -239,4 +241,8 @@
 | [0100-same-tree](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0100-same-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/priyanshusrivastava049-afk/DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 <!---LeetCode Topics End-->
